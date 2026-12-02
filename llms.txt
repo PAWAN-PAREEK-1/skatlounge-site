@@ -1,0 +1,58 @@
+# Skat Lounge: Skat Card Game
+
+> Skat Lounge is a free Skat card game for Android by Techbizzy. Play the classic German card game Skat offline against two computer opponents, with official rules, Ramsch, a league, a daily deal and an 8-lesson Skat school for beginners.
+
+## Key facts
+
+- Platform: Android phones and tablets (Google Play). Price: free to download; no coins and no pay-to-win; ads never during a game and at most one ad break every 3 games; optional one-time purchases (Premium removes ads).
+- Plays offline, with no Wi-Fi, no account and no waiting for other players.
+- Two computer opponents with four levels from Easy to Pro; no timers and adjustable game speed.
+- Rules: bidding from 18 to 264, Hand, Schneider, Schwarz and Ouvert; suit games, Grand, Null and Ramsch; Seeger-Fabian or simple scoring.
+- Cards: German, French or 4-color tournament decks, plus a large-card mode.
+- Modes: Quick Game, League with 7 divisions, Daily Deal and a Skat School with 8 lessons and a practice game with hints.
+- Fair cards: truly random shuffling, a deal number for every game and a card-luck statistic.
+- The app and home page are in German; an English Skat rules page and English blog articles are on the site.
+
+## Get the app
+
+- [Skat Lounge: Skat Card Game on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge): free download for Android phones and tablets
+- Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://skatlounge-site.vercel.app/about
+
+## Main pages
+
+- [Home](https://skatlounge-site.vercel.app/): Skat offline vs computer: learn Skat, Ramsch, league. German card game, no coins
+- [Skat Regeln: Skat lernen – Reizen, Spielwert und Zählen](https://skatlounge-site.vercel.app/skat-regeln): Skat Regeln einfach erklärt: Karten, Reizen von 18 bis 264, Spielwert berechnen, Farbspiel, Grand, Null, Ramsch und Abrechnung nach Seeger-Fabian.
+- [Skat Rules in English: How to Play Skat, Bidding and Scoring](https://skatlounge-site.vercel.app/skat-rules): How to play Skat, Germany's national card game: cards and points, trumps, bidding from 18, game value, Grand, Null, Ramsch and scoring, explained in English.
+- [Blog](https://skatlounge-site.vercel.app/blog): Skat bidding, strategy for beginners and card game guides in English from the makers of Skat Lounge.
+
+## Articles
+
+- [Best Trick-Taking Card Games to Play Offline on Android](https://skatlounge-site.vercel.app/blog/best-trick-taking-card-games-android): The best trick-taking card games to play offline on Android: Skat, Spades, Hearts, Euchre, Doppelkopf, Schafkopf, Pinochle and Bridge, with who each game suits and what to look for in an app.
+- [Skat Bidding Explained: How to Value Your Hand and How High to Bid](https://skatlounge-site.vercel.app/blog/skat-bidding-guide): How bidding works in Skat, in plain English: the bid values from 18 up, how to count matadors, how to work out your game value, and how high you can safely bid.
+- [Skat Tips for Beginners: How to Win as Declarer and Defender](https://skatlounge-site.vercel.app/blog/skat-tips-for-beginners): Practical Skat strategy for beginners: which hands to play, how to use the Skat, how to play trumps as declarer, and how defenders work together to stop the declarer.
+
+## More from Techbizzy
+
+- [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
+- [Sprinkle Garden: Pixel Art](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Tile Match Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Kindred Words: Word Solitaire](https://kindredwords-site.vercel.app/): Word association solitaire, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords)
+- [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
+- [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
+- [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
+- [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
+
+## Questions and answers
+
+- Can I play Skat offline against the computer? Yes. Skat Lounge plays fully offline against two computer opponents, with no Wi-Fi and no account, at four levels from Easy to Pro.
+- Is Skat Lounge free? Yes. It is free, with no coins and no pay-to-win. Ads never appear during a game and come at most once every 3 games; Premium removes them.
+- How can I learn Skat? The Skat School in Skat Lounge teaches Skat in 8 short lessons, and a practice game gives hints while you play. The site also has an English Skat rules page.
+- Which Skat rules does Skat Lounge use? Official rules: bidding from 18 to 264, Hand, Schneider, Schwarz and Ouvert, suit games, Grand and Null, with Seeger-Fabian or simple scoring. Ramsch is included.
+- Are the cards shuffled fairly? Yes. Shuffling is truly random, every game has a deal number, and a card-luck statistic shows the cards are fair.
+- Is Skat Lounge on iPhone? No. It is made for Android phones and tablets and is available on Google Play.
+
+## Optional
+
+- [Privacy policy](https://skatlounge-site.vercel.app/privacy)
+- [Terms](https://skatlounge-site.vercel.app/terms)

@@ -1,4 +1,4 @@
-# Skat Lounge: Skat Card Game
+# Skat Lounge: Play Skat Offline
 
 > Skat Lounge is a free Skat card game for Android by Techbizzy. Play the classic German card game Skat offline against two computer opponents, with official rules, Ramsch, a league, a daily deal and an 8-lesson Skat school for beginners.
 
@@ -15,12 +15,12 @@
 
 ## Get the app
 
-- [Skat Lounge: Skat Card Game on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge): free download for Android phones and tablets
+- [Skat Lounge: Play Skat Offline on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge): free download for Android phones and tablets
 - Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://skatlounge-site.vercel.app/about
 
 ## Main pages
 
-- [Home](https://skatlounge-site.vercel.app/): Skat offline vs computer: learn Skat, Ramsch, league. German card game, no coins
+- [Home](https://skatlounge-site.vercel.app/): Play Skat offline: learn the German card game, bid vs computer, no coins
 - [Skat Regeln: Skat lernen – Reizen, Spielwert und Zählen](https://skatlounge-site.vercel.app/skat-regeln): Skat Regeln einfach erklärt: Karten, Reizen von 18 bis 264, Spielwert berechnen, Farbspiel, Grand, Null, Ramsch und Abrechnung nach Seeger-Fabian.
 - [Skat Rules in English: How to Play Skat, Bidding and Scoring](https://skatlounge-site.vercel.app/skat-rules): How to play Skat, Germany's national card game: cards and points, trumps, bidding from 18, game value, Grand, Null, Ramsch and scoring, explained in English.
 - [Blog](https://skatlounge-site.vercel.app/blog): Skat bidding, strategy for beginners and card game guides in English from the makers of Skat Lounge.
@@ -34,13 +34,15 @@
 ## More from Techbizzy
 
 - [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
-- [Sprinkle Garden: Pixel Art](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
-- [Tile Getaway: Tile Match Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Sprinkle Garden: Pixel Puzzle](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Triple Tile Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
 - [Kindred Words: Word Solitaire](https://kindredwords-site.vercel.app/): Word association solitaire, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords)
 - [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
 - [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
 - [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
 - [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [Porch Canasta: Hand and Foot](https://porchcanasta-site.vercel.app/): Hand and Foot canasta, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.porchcanasta)
+- [Kitty Mixer: Cat Water Sort](https://kittymixer-site.vercel.app/): Color mixing sort puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kittymixer)
 - [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
 
 ## Questions and answers
